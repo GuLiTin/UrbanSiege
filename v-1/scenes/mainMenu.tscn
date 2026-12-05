@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://c4gw3l8omu4a2"]
+
+[ext_resource type="Texture2D" uid="uid://87pp245vb02l" path="res://sprites/images/mainBackgrounds/mainScreen1.jpg" id="1_7nrmo"]
+[ext_resource type="Texture2D" uid="uid://dbubr7my1o13i" path="res://sprites/buttons/start/default/Start.png" id="2_ldpc3"]
+[ext_resource type="Script" uid="uid://13gam411ew6y" path="res://scripts/mainMenu/buttonStart.gd" id="3_7nrmo"]
+[ext_resource type="Texture2D" uid="uid://c3hhtpfc55irg" path="res://sprites/buttons/shop/default/Shop.png" id="4_dj72i"]
+[ext_resource type="Texture2D" uid="uid://v68ncr0ols4a" path="res://sprites/buttons/exit/default/Exit.png" id="5_6b2wv"]
+[ext_resource type="Script" uid="uid://bciejih5yhqg2" path="res://scripts/mainMenu/buttonShop.gd" id="5_clbkb"]
+
+[sub_resource type="GDScript" id="GDScript_7nrmo"]
+script/source = "extends Button
+
+func _ready() -> void:
+	pressed.connect(_on_pressed)
+
+func _on_pressed() -> void:
+	get_tree().quit()
+"
+
+[node name="Control" type="Control" unique_id=1661257412]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=129857896]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_7nrmo")
+
+[node name="ButtonStart" type="Button" parent="." unique_id=858290932]
+layout_mode = 0
+offset_left = 64.0
+offset_top = 180.0
+offset_right = 328.0
+offset_bottom = 288.0
+icon = ExtResource("2_ldpc3")
+flat = true
+script = ExtResource("3_7nrmo")
+
+[node name="ButtonShop" type="Button" parent="." unique_id=891852121]
+layout_mode = 0
+offset_left = 66.0
+offset_top = 292.0
+offset_right = 330.0
+offset_bottom = 400.0
+icon = ExtResource("4_dj72i")
+flat = true
+script = ExtResource("5_clbkb")
+
+[node name="ButtonExit" type="Button" parent="." unique_id=1544735139]
+layout_mode = 0
+offset_left = 67.0
+offset_top = 403.0
+offset_right = 331.0
+offset_bottom = 511.0
+icon = ExtResource("5_6b2wv")
+flat = true
+script = SubResource("GDScript_7nrmo")
+
+[connection signal="pressed" from="ButtonShop" to="ButtonShop" method="_on_pressed"]

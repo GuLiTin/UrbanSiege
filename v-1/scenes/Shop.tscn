@@ -1,0 +1,98 @@
+[gd_scene format=3 uid="uid://dbj8oisi2mh0w"]
+
+[ext_resource type="Texture2D" uid="uid://87pp245vb02l" path="res://sprites/images/mainBackgrounds/mainScreen1.jpg" id="1_rgcs7"]
+[ext_resource type="Texture2D" uid="uid://mv6hu0vbeaaq" path="res://sprites/pers/skin1/Default/pers2.png" id="2_yltc6"]
+[ext_resource type="Texture2D" uid="uid://gqpocfx0xyva" path="res://sprites/pers/skin2/Walk/Спецназ_Walk1.png" id="3_m0qts"]
+[ext_resource type="Texture2D" uid="uid://dq31nh31dvmmd" path="res://sprites/pers/skin1/Walk/Спецназ_Walk1.png" id="4_m0qts"]
+[ext_resource type="Texture2D" uid="uid://buqcq2cq0gm81" path="res://sprites/buttons/buy/Buy.png" id="5_m0qts"]
+[ext_resource type="Texture2D" uid="uid://v68ncr0ols4a" path="res://sprites/buttons/exit/default/Exit.png" id="6_fpbbi"]
+[ext_resource type="Script" uid="uid://cvv3wrthganru" path="res://scripts/shop/shop.gd" id="6_ht580"]
+[ext_resource type="Script" uid="uid://cuqe2okyeogob" path="res://scripts/shop/buttonExit.gd" id="7_m0qts"]
+
+[node name="Control" type="Control" unique_id=1416527282]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=318638801]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_rgcs7")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1238955377]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = -48
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer" unique_id=455975994]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="VBoxContainer" unique_id=855783666]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+theme_override_constants/separation = 249
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/HBoxContainer2" unique_id=1550501067]
+layout_mode = 2
+texture = ExtResource("2_yltc6")
+expand_mode = 3
+
+[node name="TextureRect2" type="TextureRect" parent="VBoxContainer/HBoxContainer2" unique_id=1494041547]
+layout_mode = 2
+texture = ExtResource("3_m0qts")
+expand_mode = 3
+
+[node name="TextureRect3" type="TextureRect" parent="VBoxContainer/HBoxContainer2" unique_id=49763323]
+layout_mode = 2
+texture = ExtResource("4_m0qts")
+expand_mode = 3
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="VBoxContainer" unique_id=884117744]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+theme_override_constants/separation = 83
+
+[node name="Button" type="Button" parent="VBoxContainer/HBoxContainer3" unique_id=593825038]
+layout_mode = 2
+icon = ExtResource("5_m0qts")
+flat = true
+script = ExtResource("6_ht580")
+
+[node name="Button2" type="Button" parent="VBoxContainer/HBoxContainer3" unique_id=264905329]
+layout_mode = 2
+icon = ExtResource("5_m0qts")
+flat = true
+script = ExtResource("6_ht580")
+
+[node name="Button3" type="Button" parent="VBoxContainer/HBoxContainer3" unique_id=234797502]
+layout_mode = 2
+icon = ExtResource("5_m0qts")
+flat = true
+
+[node name="ButtonExit" type="Button" parent="." unique_id=2111986535]
+layout_mode = 0
+offset_left = 37.0
+offset_top = 27.0
+offset_right = 301.0
+offset_bottom = 135.0
+icon = ExtResource("6_fpbbi")
+flat = true
+script = ExtResource("7_m0qts")
+
+[connection signal="pressed" from="VBoxContainer/HBoxContainer3/Button" to="VBoxContainer/HBoxContainer3/Button" method="_on_buy_skin_1_pressed"]
+[connection signal="pressed" from="VBoxContainer/HBoxContainer3/Button2" to="VBoxContainer/HBoxContainer3/Button2" method="_on_buy_skin_2_pressed"]
+[connection signal="pressed" from="ButtonExit" to="ButtonExit" method="_on_pressed"]

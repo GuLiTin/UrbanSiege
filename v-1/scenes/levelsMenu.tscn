@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://dvpogyu68hg62"]
+
+[ext_resource type="Texture2D" uid="uid://87pp245vb02l" path="res://sprites/images/mainBackgrounds/mainScreen1.jpg" id="1_c7dr4"]
+[ext_resource type="Script" uid="uid://dvvy6v7evjmyp" path="res://scripts/levels/levels.gd" id="1_qxo6g"]
+[ext_resource type="Texture2D" uid="uid://6204xgw4p1rw" path="res://sprites/buttons/play/default/PlayActive.png" id="2_c7dr4"]
+[ext_resource type="Texture2D" uid="uid://cjws85ovj2geb" path="res://sprites/buttons/numbers/1.png" id="4_ptfn3"]
+
+[node name="Control" type="Control" unique_id=1790688259]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_qxo6g")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=712408329]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_c7dr4")
+
+[node name="PlayBtn" type="Button" parent="." unique_id=1981002705]
+layout_mode = 0
+offset_left = 45.0
+offset_top = 125.0
+offset_right = 309.0
+offset_bottom = 233.0
+icon = ExtResource("2_c7dr4")
+flat = true
+script = ExtResource("1_qxo6g")
+
+[node name="Level1Btn" type="Button" parent="." unique_id=872362366]
+layout_mode = 0
+offset_left = 759.0
+offset_top = 505.0
+offset_right = 831.0
+offset_bottom = 577.0
+icon = ExtResource("4_ptfn3")
+flat = true
+
+[node name="Level2Btn" type="Button" parent="." unique_id=1172777290]
+layout_mode = 0
+offset_left = 993.0
+offset_top = 382.0
+offset_right = 1065.0
+offset_bottom = 454.0
+icon = ExtResource("4_ptfn3")
+flat = true
+
+[node name="Level3Btn" type="Button" parent="." unique_id=2096776244]
+layout_mode = 0
+offset_left = 141.0
+offset_top = 408.0
+offset_right = 213.0
+offset_bottom = 480.0
+icon = ExtResource("4_ptfn3")
+flat = true
+
+[connection signal="pressed" from="PlayBtn" to="." method="_on_play_pressed"]

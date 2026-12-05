@@ -1,0 +1,91 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://damabgp50s3fk"]
+
+[ext_resource type="Texture2D" uid="uid://cv7qhyx641e2m" path="res://sprites/pers/skin2/Default/Спецназ_Default1.png" id="1_x6ndp"]
+[ext_resource type="Texture2D" uid="uid://ddxmu0tyvlr67" path="res://sprites/pers/skin2/Default/Спецназ_Default2.png" id="2_uke3b"]
+[ext_resource type="Texture2D" uid="uid://by5ssp03v1vth" path="res://sprites/pers/skin2/Default/Спецназ_Default3.png" id="3_air6b"]
+[ext_resource type="Texture2D" uid="uid://dcvq5gaaboh7y" path="res://sprites/pers/skin2/Default/Спецназ_Default4.png" id="4_4e57r"]
+[ext_resource type="Texture2D" uid="uid://dsyaol43551ax" path="res://sprites/pers/skin2/Default/Спецназ_Default5.png" id="5_k1g5j"]
+[ext_resource type="Texture2D" uid="uid://dksx1i46upswj" path="res://sprites/pers/skin2/Default/Спецназ_Default6.png" id="6_hyi7c"]
+[ext_resource type="Texture2D" uid="uid://c1hs76gtt6cf1" path="res://sprites/pers/skin2/Default/Спецназ_Default7.png" id="7_3onb7"]
+[ext_resource type="Texture2D" uid="uid://gqpocfx0xyva" path="res://sprites/pers/skin2/Walk/Спецназ_Walk1.png" id="8_72pyl"]
+[ext_resource type="Texture2D" uid="uid://dur5x33v36e88" path="res://sprites/pers/skin2/Walk/Спецназ_Walk2.png" id="9_lug8s"]
+[ext_resource type="Texture2D" uid="uid://dmlxqgm8yuv3q" path="res://sprites/pers/skin2/Walk/Спецназ_Walk3.png" id="10_50hrn"]
+[ext_resource type="Texture2D" uid="uid://dcm1ubvx63xen" path="res://sprites/pers/skin2/Walk/Спецназ_Walk4.png" id="11_fyri5"]
+[ext_resource type="Texture2D" uid="uid://ceyhs1av8botp" path="res://sprites/pers/skin2/Walk/Спецназ_Walk5.png" id="12_2vimr"]
+[ext_resource type="Texture2D" uid="uid://dmh1mhnod6dlh" path="res://sprites/pers/skin2/Walk/Спецназ_Walk6.png" id="13_6nx1e"]
+[ext_resource type="Texture2D" uid="uid://ve7es2t4vp77" path="res://sprites/pers/skin2/Walk/Спецназ_Walk7.png" id="14_c0e2q"]
+[ext_resource type="Texture2D" uid="uid://nvrvwmmnp43a" path="res://sprites/pers/skin2/Walk/Спецназ_Walk8.png" id="15_2ewnu"]
+[ext_resource type="Texture2D" uid="uid://hvf4del2ntm6" path="res://sprites/pers/skin2/Walk/Спецназ_Walk9.png" id="16_2g06e"]
+[ext_resource type="Texture2D" uid="uid://cfkguudsqdiek" path="res://sprites/pers/skin2/Walk/Спецназ_Walk10.png" id="17_kipdt"]
+[ext_resource type="Texture2D" uid="uid://c5afued3h37il" path="res://sprites/pers/skin2/Walk/Спецназ_Walk11.png" id="18_08x0n"]
+[ext_resource type="Texture2D" uid="uid://nr4hspe7nqtd" path="res://sprites/pers/skin2/Walk/Спецназ_Walk12.png" id="19_nb778"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_x6ndp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_uke3b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_air6b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_4e57r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_k1g5j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_hyi7c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_3onb7")
+}],
+"loop": 1,
+"name": &"Default",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_72pyl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_lug8s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_50hrn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_fyri5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_2vimr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_6nx1e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_c0e2q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_2ewnu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_2g06e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_kipdt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_08x0n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_nb778")
+}],
+"loop": 1,
+"name": &"Walk",
+"speed": 12.0
+}]
