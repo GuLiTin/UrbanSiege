@@ -24,6 +24,7 @@
 [ext_resource type="Texture2D" uid="uid://bcgto5o7upigm" path="res://sprites/walls/СветлыеДоски.png" id="22_4i610"]
 [ext_resource type="Texture2D" uid="uid://bb4lbg0fn1niv" path="res://sprites/images/photos/Снимок экрана 2026-11-23 131510.png" id="23_bspuh"]
 [ext_resource type="Texture2D" uid="uid://bjm1ypk537kny" path="res://sprites/images/photos/Снимок экрана 2026-11-23 131758.png" id="24_e6c55"]
+[ext_resource type="PackedScene" uid="uid://cq2akwvd2nto2" path="res://presets/closet.tscn" id="26_5hupw"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vkqoe"]
 size = Vector2(91, 171)
@@ -102,7 +103,7 @@ animations = [{
 size = Vector2(3629, 205)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_co6qv"]
-size = Vector2(1128.4375, 119.15625)
+size = Vector2(196, 152)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_e6c55"]
 size = Vector2(3655, 119.15625)
@@ -127,6 +128,18 @@ animation = &"walk"
 frame_progress = 0.4609172
 
 [node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=926794649]
+limit_enabled = false
+
+[node name="CanvasLayer" type="CanvasLayer" parent="CharacterBody2D" unique_id=216462415]
+
+[node name="ColorRect" type="ColorRect" parent="CharacterBody2D/CanvasLayer" unique_id=1964675620]
+modulate = Color(1, 1, 1, 0)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.011764706, 0.011764706, 0.011764706, 1)
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=144824793]
 position = Vector2(44, 187)
@@ -138,6 +151,16 @@ metadata/_edit_lock_ = true
 
 [node name="CollisionShapeWall1" type="CollisionShape2D" parent="StaticBody2D" unique_id=1115200996]
 position = Vector2(-1174.2188, -578.5781)
+shape = SubResource("RectangleShape2D_co6qv")
+metadata/_edit_lock_ = true
+
+[node name="CollisionShapeCloset1" type="CollisionShape2D" parent="StaticBody2D" unique_id=280053122]
+position = Vector2(-860, -550.5)
+shape = SubResource("RectangleShape2D_co6qv")
+metadata/_edit_lock_ = true
+
+[node name="CollisionShapeCloset2" type="CollisionShape2D" parent="StaticBody2D" unique_id=2096642369]
+position = Vector2(532, -593)
 shape = SubResource("RectangleShape2D_co6qv")
 metadata/_edit_lock_ = true
 
@@ -233,3 +256,9 @@ offset_right = -1091.0
 offset_bottom = -475.0
 texture = ExtResource("24_e6c55")
 metadata/_edit_lock_ = true
+
+[node name="Closet1" parent="StaticBody2D" unique_id=304202520 instance=ExtResource("26_5hupw")]
+position = Vector2(-861, -494)
+
+[node name="Closet1" parent="." unique_id=1198403732 instance=ExtResource("26_5hupw")]
+position = Vector2(360, -597)

@@ -6,6 +6,8 @@
 [ext_resource type="Texture2D" uid="uid://c3hhtpfc55irg" path="res://sprites/buttons/shop/default/Shop.png" id="4_dj72i"]
 [ext_resource type="Texture2D" uid="uid://v68ncr0ols4a" path="res://sprites/buttons/exit/default/Exit.png" id="5_6b2wv"]
 [ext_resource type="Script" uid="uid://bciejih5yhqg2" path="res://scripts/mainMenu/buttonShop.gd" id="5_clbkb"]
+[ext_resource type="Texture2D" uid="uid://c2r5cyf13wmyy" path="res://sprites/buttons/skills/default/Skills.png" id="7_ldpc3"]
+[ext_resource type="Script" uid="uid://lrphyv1u80xa" path="res://scripts/mainMenu/buttonSkills.gd" id="8_y35fp"]
 
 [sub_resource type="GDScript" id="GDScript_7nrmo"]
 script/source = "extends Button
@@ -37,9 +39,9 @@ texture = ExtResource("1_7nrmo")
 [node name="ButtonStart" type="Button" parent="." unique_id=858290932]
 layout_mode = 0
 offset_left = 64.0
-offset_top = 180.0
+offset_top = 109.0
 offset_right = 328.0
-offset_bottom = 288.0
+offset_bottom = 217.0
 icon = ExtResource("2_ldpc3")
 flat = true
 script = ExtResource("3_7nrmo")
@@ -47,9 +49,9 @@ script = ExtResource("3_7nrmo")
 [node name="ButtonShop" type="Button" parent="." unique_id=891852121]
 layout_mode = 0
 offset_left = 66.0
-offset_top = 292.0
+offset_top = 325.0
 offset_right = 330.0
-offset_bottom = 400.0
+offset_bottom = 433.0
 icon = ExtResource("4_dj72i")
 flat = true
 script = ExtResource("5_clbkb")
@@ -57,11 +59,22 @@ script = ExtResource("5_clbkb")
 [node name="ButtonExit" type="Button" parent="." unique_id=1544735139]
 layout_mode = 0
 offset_left = 67.0
-offset_top = 403.0
+offset_top = 434.0
 offset_right = 331.0
-offset_bottom = 511.0
+offset_bottom = 542.0
 icon = ExtResource("5_6b2wv")
 flat = true
 script = SubResource("GDScript_7nrmo")
 
+[node name="ButtonSkills" type="Button" parent="." unique_id=1563617402]
+layout_mode = 0
+offset_left = 64.0
+offset_top = 217.0
+offset_right = 328.0
+offset_bottom = 325.0
+icon = ExtResource("7_ldpc3")
+flat = true
+script = ExtResource("8_y35fp")
+
 [connection signal="pressed" from="ButtonShop" to="ButtonShop" method="_on_pressed"]
+[connection signal="pressed" from="ButtonSkills" to="ButtonSkills" method="_on_pressed"]

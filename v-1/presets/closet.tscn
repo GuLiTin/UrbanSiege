@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://cq2akwvd2nto2"]
+
+[ext_resource type="Texture2D" uid="uid://cmdx3jawrkaf" path="res://sprites/objects/Шкаф.png" id="1_l1qs4"]
+
+[sub_resource type="GDScript" id="GDScript_5hupw"]
+script/source = "extends Node2D # Если корневой узел шкафа — StaticBody2D, напишите extends StaticBody2D
+
+# Это поле появится в инспекторе у каждого шкафа.
+# В нём мы будем писать имя маркера: \"CameraPoint1\" или \"CameraPoint2\"
+@export var marker_name: String = \"CameraPoint1\"
+"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5hupw"]
+size = Vector2(350.5, 193.5)
+
+[node name="Closet1" type="Sprite2D" unique_id=304202520]
+z_index = 1
+texture = ExtResource("1_l1qs4")
+script = SubResource("GDScript_5hupw")
+
+[node name="InteractionZone" type="Area2D" parent="." unique_id=2058935250]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InteractionZone" unique_id=1120724871]
+position = Vector2(-1.25, 141.25)
+shape = SubResource("RectangleShape2D_5hupw")
+
+[node name="CameraPoint" type="Marker2D" parent="." unique_id=758917504]
+
+[node name="HidePoint" type="Marker2D" parent="." unique_id=650352630]

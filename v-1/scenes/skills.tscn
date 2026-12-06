@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://dskhtnq4avm43"]
+
+[ext_resource type="Texture2D" uid="uid://87pp245vb02l" path="res://sprites/images/mainBackgrounds/mainScreen1.jpg" id="1_pq0ql"]
+[ext_resource type="Script" uid="uid://xxfsh3mr6kxd" path="res://scripts/skills/skills.gd" id="2_tagdd"]
+
+[node name="Skills" type="Control" unique_id=1069865020]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1197932252]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_pq0ql")
+script = ExtResource("2_tagdd")
